@@ -2,6 +2,9 @@
 
 **FR** · [English below](#english)
 
+![Galerie des 13 effets du reel](effects/galerie.jpg)
+
+
 Sources et skill pour monter des reels **avec Claude Code**, sans CapCut ni Premiere : un avatar HeyGen, une voix, et un montage avec effets écrit en code ([Remotion](https://www.remotion.dev/)).
 
 Guide pas à pas (avec les images du reel) : **[Monte un reel avec Claude](https://www.cloudtechinnovation.com/montage/)** · Cloud Tech Innovation.
