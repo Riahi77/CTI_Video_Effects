@@ -1,0 +1,8 @@
+﻿node_modules/
+out/
+public/reel/*
+!public/reel/LISEZ-MOI.md
+__pycache__/
+*.wav
+*.mp4
+

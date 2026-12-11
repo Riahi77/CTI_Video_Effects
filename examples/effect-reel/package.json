@@ -1,0 +1,24 @@
+﻿{
+  "name": "reel-montage-claude",
+  "version": "1.0.0",
+  "description": "Montage d'un reel avec effets, écrit en code (Remotion) et construit par Claude",
+  "license": "MIT",
+  "private": true,
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "still": "remotion still src/index.ts EffectReel out/still.png --frame=90 --scale=0.5",
+    "render": "remotion render src/index.ts EffectReel out/reel.mp4 --codec=h264 --crf=16 --pixel-format=yuv420p"
+  },
+  "dependencies": {
+    "@remotion/bundler": "4.0.541",
+    "@remotion/cli": "4.0.541",
+    "@remotion/renderer": "4.0.541",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.541"
+  },
+  "devDependencies": {
+    "@types/react": "19.3.0",
+    "typescript": "7.0.2"
+  }
+}
