@@ -1,4 +1,4 @@
-﻿---
+---
 name: cloudtechinnovation-reels
 description: Monte un reel Cloud Tech Innovation avec effets (« Effect Style ») à partir d'un script, de clips d'avatar HeyGen et de la voix de Sami, en code avec Remotion : sous-titres mot par mot, barre de message tapée, avant/après, mur de reels, storyboard, appel en commentaire, puis rendu, son à −14 LUFS, musique, miniature et fichier légende. À utiliser quand Sami demande un reel « Effect Style », « monte-moi un reel avec effets », « reel Cloud Tech Innovation avec avatar », ou veut refaire le reel « Claude a tout monté ». Ne sert pas aux vidéos longues ni aux montages d'un tournage réel (voir tunisian-clean-cut).
 ---
