@@ -1,17 +1,50 @@
 {
   "name": "cloudtechinnovation",
-  "owner": { "name": "Sami RIAHI", "url": "https://www.cloudtechinnovation.com" },
-  "metadata": { "description": "Skills Claude Code de Cloud Tech Innovation pour monter des reels avec effets" },
+  "owner": {
+    "name": "Sami RIAHI",
+    "url": "https://www.cloudtechinnovation.com"
+  },
+  "metadata": {
+    "description": "Skills Claude Code de Cloud Tech Innovation pour les créateurs de contenu : monter des reels avec effets, scripts, YouTube, animation"
+  },
   "plugins": [
     {
       "name": "cloudtechinnovation-reels",
       "source": "./",
       "description": "Monte un reel avec effets (avatar HeyGen, voix, Remotion) : script, clips, mots chronométrés, images fixes, rendu, son, musique, miniature et légende.",
       "version": "1.0.0",
-      "author": { "name": "Sami RIAHI" },
+      "author": {
+        "name": "Sami RIAHI"
+      },
       "homepage": "https://www.cloudtechinnovation.com/montage/",
       "license": "MIT",
-      "keywords": ["video", "reels", "remotion", "heygen", "effects", "cloudtechinnovation"]
+      "keywords": [
+        "video",
+        "reels",
+        "remotion",
+        "heygen",
+        "effects",
+        "cloudtechinnovation"
+      ]
+    },
+    {
+      "name": "cloudtechinnovation-creator-pack",
+      "source": "./creator-pack",
+      "description": "Pack de skills libres (MIT) pour créateurs de contenu : 100 formules d'accroche, 11 skills YouTube, 10 skills d'animation vidéo (Remotion).",
+      "version": "1.0.0",
+      "author": {
+        "name": "Sami RIAHI"
+      },
+      "homepage": "https://www.cloudtechinnovation.com/montage/",
+      "license": "MIT",
+      "keywords": [
+        "video",
+        "youtube",
+        "shorts",
+        "hooks",
+        "remotion",
+        "content-creator"
+      ]
     }
   ]
 }

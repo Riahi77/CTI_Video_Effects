@@ -27,6 +27,14 @@ Ou dis simplement à Claude : « Télécharge et installe le skill de ce dépôt
 
 Puis demande par exemple : « monte-moi un reel Effect Style avec mon avatar ».
 
+**Le pack créateur** (skills libres de tiers, sous licence MIT : accroches, YouTube, animation) s'installe à part :
+
+```
+/plugin install cloudtechinnovation-creator-pack@cloudtechinnovation
+```
+
+Il contient 22 skills : `viral-hooks` (100 formules d'accroche), `yt-script`, `yt-package`, `yt-seo`, `yt-shorts`, `yt-viral`… (11 skills YouTube), et 10 skills d'animation (`remotion-video`, `explainer-video`, `lower-thirds`, `chart-animation`…). Ils sont copiés sans modification avec leurs licences et leurs auteurs : voir [`creator-pack/THIRD_PARTY.md`](creator-pack/THIRD_PARTY.md). Pour transformer une vidéo longue en shorts, installe aussi [claude-shorts](https://github.com/AgriciDaniel/claude-shorts) depuis son dépôt (MIT).
+
 ## Installer à la main
 
 Copie le dossier `skills/cloudtechinnovation-reels` dans `~/.claude/skills/` (sous Windows : `%USERPROFILE%\.claude\skills\`). Dans Claude Code, demande ensuite par exemple : « monte-moi un reel Effect Style avec mon avatar ». Le skill reprend les chemins et les règles de Sami (Cloud Tech Innovation) : adapte la section « Fichiers et dossiers » à ton installation.
@@ -91,6 +99,14 @@ In Claude Code, type these two commands:
 Or simply tell Claude: "Download and install the skill in this repository: https://github.com/Riahi77/CloudeCode-VideoEffectsSkills".
 
 Then ask, for example: "edit me an Effect Style reel with my avatar".
+
+**The creator pack** (free third-party skills under the MIT licence: hooks, YouTube, animation) installs separately:
+
+```
+/plugin install cloudtechinnovation-creator-pack@cloudtechinnovation
+```
+
+It holds 22 skills: `viral-hooks` (100 hook formulas), `yt-script`, `yt-package`, `yt-seo`, `yt-shorts`, `yt-viral`… (11 YouTube skills), and 10 animation skills (`remotion-video`, `explainer-video`, `lower-thirds`, `chart-animation`…). They are copied unmodified with their licences and authors: see [`creator-pack/THIRD_PARTY.md`](creator-pack/THIRD_PARTY.md). To turn a long video into shorts, also install [claude-shorts](https://github.com/AgriciDaniel/claude-shorts) from its own repository (MIT).
 
 ### Install by hand
 
