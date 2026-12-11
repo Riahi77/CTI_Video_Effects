@@ -1,4 +1,4 @@
-# CloudeCode-VideoEffectsSkills
+# CTI_Video_Effects
 
 **FR** · [English below](#english)
 
@@ -19,11 +19,11 @@ Guide pas à pas (avec les images du reel) : **[Monte un reel avec Claude](https
 Dans Claude Code, tape ces deux commandes :
 
 ```
-/plugin marketplace add Riahi77/CloudeCode-VideoEffectsSkills
+/plugin marketplace add Riahi77/CTI_Video_Effects
 /plugin install cloudtechinnovation-reels@cloudtechinnovation
 ```
 
-Ou dis simplement à Claude : « Télécharge et installe le skill de ce dépôt : https://github.com/Riahi77/CloudeCode-VideoEffectsSkills ».
+Ou dis simplement à Claude : « Télécharge et installe le skill de ce dépôt : https://github.com/Riahi77/CTI_Video_Effects ».
 
 Puis demande par exemple : « monte-moi un reel Effect Style avec mon avatar ».
 
@@ -92,11 +92,11 @@ Step-by-step guide (with the reel's images): **[Edit a reel with Claude](https:/
 In Claude Code, type these two commands:
 
 ```
-/plugin marketplace add Riahi77/CloudeCode-VideoEffectsSkills
+/plugin marketplace add Riahi77/CTI_Video_Effects
 /plugin install cloudtechinnovation-reels@cloudtechinnovation
 ```
 
-Or simply tell Claude: "Download and install the skill in this repository: https://github.com/Riahi77/CloudeCode-VideoEffectsSkills".
+Or simply tell Claude: "Download and install the skill in this repository: https://github.com/Riahi77/CTI_Video_Effects".
 
 Then ask, for example: "edit me an Effect Style reel with my avatar".
 

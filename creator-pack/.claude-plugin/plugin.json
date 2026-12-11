@@ -4,7 +4,7 @@
   "description": "Pack de skills libres (MIT) pour les créateurs de contenu : 100 formules d'accroche, 11 skills YouTube (script, titre, miniature, SEO, shorts) et 10 skills d'animation vidéo (Remotion, infographies, explainer).",
   "author": { "name": "Sami RIAHI", "url": "https://www.cloudtechinnovation.com" },
   "homepage": "https://www.cloudtechinnovation.com/montage/",
-  "repository": "https://github.com/Riahi77/CloudeCode-VideoEffectsSkills",
+  "repository": "https://github.com/Riahi77/CTI_Video_Effects",
   "license": "MIT",
   "keywords": ["video", "youtube", "shorts", "hooks", "remotion", "content-creator"]
 }

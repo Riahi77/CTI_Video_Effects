@@ -5,7 +5,7 @@ description: "Monte un reel Cloud Tech Innovation avec effets (« Effect Style �
 
 # Reels Cloud Tech Innovation — Effect Style
 
-Skill de Sami RIAHI (Cloud Tech Innovation). Il fixe la manière de fabriquer un reel avec avatar HeyGen, monté en code par Claude avec Remotion. Le reel d'origine (53 s) et son code sont dans le dépôt `Riahi77/CloudeCode-VideoEffectsSkills`, dossier `examples/effect-reel/`.
+Skill de Sami RIAHI (Cloud Tech Innovation). Il fixe la manière de fabriquer un reel avec avatar HeyGen, monté en code par Claude avec Remotion. Le reel d'origine (53 s) et son code sont dans le dépôt `Riahi77/CTI_Video_Effects`, dossier `examples/effect-reel/`.
 
 Installé en plugin, le dépôt (exemple de reel, outils, fiche de style) est dans `${CLAUDE_PLUGIN_ROOT}` : les chemins `examples/effect-reel/…` ci-dessous s'y trouvent.
 
@@ -60,7 +60,7 @@ Lire `examples/effect-reel/docs/Effect-Style.md` du dépôt (ou le fichier `Effe
 ## Fichiers et dossiers de Sami (par défaut)
 
 - Dossier de travail : `E:\Travail\04_Reels_et_Videos\Reels` (`input/`, `output/`, `references/`, `remotion/`).
-- Dépôt de ce skill et du reel d'exemple : `E:\Travail\04_Reels_et_Videos\Outils\CloudeCode-VideoEffectsSkills`.
+- Dépôt de ce skill et du reel d'exemple : `E:\Travail\04_Reels_et_Videos\Outils\CTI_Video_Effects`.
 - Voix, ton, interdits : `~/.claude/instagram/voice.md`.
 - Skills voisins : `global-video-styles` (15 styles, bibliothèque de sons), `effects`, `ig-reel`, `ig-caption`, `ig-human`.
 

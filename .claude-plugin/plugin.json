@@ -4,7 +4,7 @@
   "description": "Monte un reel avec effets (avatar HeyGen, voix, Remotion) : script, clips, mots chronométrés, images fixes, rendu, son, musique, miniature et légende.",
   "author": { "name": "Sami RIAHI", "url": "https://www.cloudtechinnovation.com" },
   "homepage": "https://www.cloudtechinnovation.com/montage/",
-  "repository": "https://github.com/Riahi77/CloudeCode-VideoEffectsSkills",
+  "repository": "https://github.com/Riahi77/CTI_Video_Effects",
   "license": "MIT",
   "keywords": ["video", "reels", "remotion", "heygen", "effects"]
 }
