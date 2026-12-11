@@ -7,6 +7,8 @@ description: Monte un reel Cloud Tech Innovation avec effets (« Effect Style »
 
 Skill de Sami RIAHI (Cloud Tech Innovation). Il fixe la manière de fabriquer un reel avec avatar HeyGen, monté en code par Claude avec Remotion. Le reel d'origine (53 s) et son code sont dans le dépôt `Riahi77/CloudeCode-VideoEffectsSkills`, dossier `examples/effect-reel/`.
 
+Installé en plugin, le dépôt (exemple de reel, outils, fiche de style) est dans `${CLAUDE_PLUGIN_ROOT}` : les chemins `examples/effect-reel/…` ci-dessous s'y trouvent.
+
 ## Règles absolues (toujours)
 
 1. **Aucun rendu complet sans l'accord de Sami.** On montre d'abord des images fixes, puis il dit « rends-le ».

@@ -1,0 +1,17 @@
+{
+  "name": "cloudtechinnovation",
+  "owner": { "name": "Sami RIAHI", "url": "https://www.cloudtechinnovation.com" },
+  "metadata": { "description": "Skills Claude Code de Cloud Tech Innovation pour monter des reels avec effets" },
+  "plugins": [
+    {
+      "name": "cloudtechinnovation-reels",
+      "source": "./",
+      "description": "Monte un reel avec effets (avatar HeyGen, voix, Remotion) : script, clips, mots chronométrés, images fixes, rendu, son, musique, miniature et légende.",
+      "version": "1.0.0",
+      "author": { "name": "Sami RIAHI" },
+      "homepage": "https://www.cloudtechinnovation.com/montage/",
+      "license": "MIT",
+      "keywords": ["video", "reels", "remotion", "heygen", "effects", "cloudtechinnovation"]
+    }
+  ]
+}

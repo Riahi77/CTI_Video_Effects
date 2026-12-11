@@ -13,7 +13,20 @@ Guide pas à pas (avec les images du reel) : **[Monte un reel avec Claude](https
 | `skills/cloudtechinnovation-reels/` | Le skill Claude Code de Cloud Tech Innovation : règles, fiche de style, chaîne de fabrication d'un reel (script → clips HeyGen → mots chronométrés → montage → images fixes → rendu → son → musique → miniature et légende) |
 | `examples/effect-reel/` | Le reel d'exemple de 53 secondes : code Remotion, mots chronométrés, script et prompt HeyGen, fiche de style, outils (transcription, alignement, images fixes) |
 
-## Installer le skill
+## Installer (le plus simple)
+
+Dans Claude Code, tape ces deux commandes :
+
+```
+/plugin marketplace add Riahi77/CloudeCode-VideoEffectsSkills
+/plugin install cloudtechinnovation-reels@cloudtechinnovation
+```
+
+Ou dis simplement à Claude : « Télécharge et installe le skill de ce dépôt : https://github.com/Riahi77/CloudeCode-VideoEffectsSkills ».
+
+Puis demande par exemple : « monte-moi un reel Effect Style avec mon avatar ».
+
+## Installer à la main
 
 Copie le dossier `skills/cloudtechinnovation-reels` dans `~/.claude/skills/` (sous Windows : `%USERPROFILE%\.claude\skills\`). Dans Claude Code, demande ensuite par exemple : « monte-moi un reel Effect Style avec mon avatar ». Le skill reprend les chemins et les règles de Sami (Cloud Tech Innovation) : adapte la section « Fichiers et dossiers » à ton installation.
 
@@ -56,7 +69,20 @@ Step-by-step guide (with the reel's images): **[Edit a reel with Claude](https:/
 | `skills/cloudtechinnovation-reels/` | The Cloud Tech Innovation Claude Code skill (in French): rules, style sheet, the production chain of a reel (script → HeyGen clips → word timings → edit → still frames → render → sound → music → thumbnail and caption) |
 | `examples/effect-reel/` | The 53-second example reel: Remotion code, word timings, script and HeyGen prompt, style sheet, tools (transcription, alignment, still frames) |
 
-### Install the skill
+### Install (the easy way)
+
+In Claude Code, type these two commands:
+
+```
+/plugin marketplace add Riahi77/CloudeCode-VideoEffectsSkills
+/plugin install cloudtechinnovation-reels@cloudtechinnovation
+```
+
+Or simply tell Claude: "Download and install the skill in this repository: https://github.com/Riahi77/CloudeCode-VideoEffectsSkills".
+
+Then ask, for example: "edit me an Effect Style reel with my avatar".
+
+### Install by hand
 
 Copy the `skills/cloudtechinnovation-reels` folder into `~/.claude/skills/` (on Windows: `%USERPROFILE%\.claude\skills\`). Then ask Claude Code, for example: "edit me an Effect Style reel with my avatar". The skill uses Sami's paths and rules (Cloud Tech Innovation): adapt the "Fichiers et dossiers" section to your own setup.
 
