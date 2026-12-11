@@ -12,6 +12,7 @@ Guide pas à pas (avec les images du reel) : **[Monte un reel avec Claude](https
 |---|---|
 | `skills/cloudtechinnovation-reels/` | Le skill Claude Code de Cloud Tech Innovation : règles, fiche de style, chaîne de fabrication d'un reel (script → clips HeyGen → mots chronométrés → montage → images fixes → rendu → son → musique → miniature et légende) |
 | `examples/effect-reel/` | Le reel d'exemple de 53 secondes : code Remotion, mots chronométrés, script et prompt HeyGen, fiche de style, outils (transcription, alignement, images fixes) |
+| `effects/` | Le catalogue des 13 effets du reel, avec aperçu, composant et réglages de chacun ([voir la galerie](effects/README.md)) |
 
 ## Installer (le plus simple)
 
@@ -76,6 +77,7 @@ Step-by-step guide (with the reel's images): **[Edit a reel with Claude](https:/
 |---|---|
 | `skills/cloudtechinnovation-reels/` | The Cloud Tech Innovation Claude Code skill (in French): rules, style sheet, the production chain of a reel (script → HeyGen clips → word timings → edit → still frames → render → sound → music → thumbnail and caption) |
 | `examples/effect-reel/` | The 53-second example reel: Remotion code, word timings, script and HeyGen prompt, style sheet, tools (transcription, alignment, still frames) |
+| `effects/` | The catalogue of the reel's 13 effects, with preview, component and settings for each ([see the gallery](effects/README.md)) |
 
 ### Install (the easy way)
 
