@@ -48,6 +48,14 @@ La vidéo, l'avatar et la voix (ils appartiennent à leur auteur), les logos d'a
 - [claude-video-styles](https://github.com/msraoudh/claude-video-styles) : 15 styles de vidéo, bibliothèque de sons.
 - [claude-video-effects](https://github.com/Vibha-Ramprakash/claude-video-effects) : effets vidéo pour Claude Code.
 
+Ces deux skills appartiennent à leurs auteurs et ont leur propre licence : on ne les copie pas ici, on les installe depuis leur dépôt d'origine. Colle cette phrase dans Claude Code :
+
+```
+Télécharge et installe tous les skills de https://github.com/msraoudh/claude-video-styles et de https://github.com/Vibha-Ramprakash/claude-video-effects
+```
+
+Attention : `claude-video-effects` est réservé à un usage non commercial. Lis sa licence avant de l'utiliser pour du travail payant.
+
 Ces deux skills n'ont pas servi à monter le reel d'exemple : seuls leurs polices et le générateur de sons ont été empruntés.
 
 ## Licence
@@ -103,6 +111,14 @@ The video, the avatar and the voice (they belong to their author), app logos (tr
 
 - [claude-video-styles](https://github.com/msraoudh/claude-video-styles): 15 video styles, sound library.
 - [claude-video-effects](https://github.com/Vibha-Ramprakash/claude-video-effects): video effects for Claude Code.
+
+These two skills belong to their authors and have their own licence: we do not copy them here, you install them from their original repository. Paste this sentence into Claude Code:
+
+```
+Download and install all the skills from https://github.com/msraoudh/claude-video-styles and https://github.com/Vibha-Ramprakash/claude-video-effects
+```
+
+Note: `claude-video-effects` is for non-commercial use only. Read its licence before using it for paid work.
 
 These two skills were not used to edit the example reel: only their fonts and the sound generator were borrowed.
 
